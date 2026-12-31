@@ -4,6 +4,14 @@ window.USEFUL_VERSION_LOG = {
   "app": "hmmmMeme PH",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-31",
+      "notes": [
+        "Meme maker: anim na layout, sarili mong litrato o mga mukha namin",
+        "I-save ang meme, at balikan ang huling 40 na nakita mo"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-04",
       "notes": [

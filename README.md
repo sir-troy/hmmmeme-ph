@@ -4,7 +4,7 @@ Random Pinoy memes, isang click lang.
 
 **Live:** https://hmmmeme-ph.useful-indeed.com
 
-hmmmMeme PH is the Pinoy edition of hmmmMeme: isang click, isang random na Pinoy meme. Perfect for coffee breaks, after a long meeting, or kapag kailangan mo lang tumawa. Walang account, walang feed — memes lang.
+hmmmMeme PH is the Pinoy edition of hmmmMeme: isang click, isang random na Pinoy meme. Perfect for coffee breaks, after a long meeting, or kapag kailangan mo lang tumawa. Walang account, walang feed — memes lang. May meme maker din na may anim na layout, listahan ng naka-save na memes, at ang mga huli mong nakita.
 
 ## How to use
 
@@ -14,7 +14,7 @@ hmmmMeme PH is the Pinoy edition of hmmmMeme: isang click, isang random na Pinoy
 
 ## Privacy
 
-Everything runs in your browser. Walang personal data na sine-save. Ang “memes nakita” counter ay nasa bukas na tab lang.
+Everything runs in your browser. Ang mga meme na in-save mo at ang huling 40 na nakita mo ay nasa browser mo lang (local storage). Hindi umaalis sa device mo ang mga litratong inilalagay mo sa meme maker.
 
 Part of [useful-indeed](https://useful-indeed.com) — a growing shelf of small, free web tools.
 
